@@ -2,6 +2,8 @@
 
 Public research prototype / V1.0.0
 
+> Licensing: original research prose is additionally offered under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Existing MIT grants remain effective. Photographs, participant records and third-party content are excluded from the CC grant. See [licensing & rights](../RIGHTS.md).
+
 ## Research position
 The original artwork originates in the artist’s experience of bodily pigmentation and socially constructed expectations. Its appropriation of the commercial colour fan situates intimate photographs within a system ordinarily used to specify and circulate commodities. The extension retains this tension rather than treating the body as a neutral source of colour.
 
