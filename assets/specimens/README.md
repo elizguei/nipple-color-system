@@ -1,0 +1,1 @@
+Only separately authorised, reviewed exhibition crops named NC-0001.jpg etc. may be deliberately placed here for public release. Original photos and consent records never belong here. JPEGs are ignored by Git by default. See START-HERE in the distribution kit.

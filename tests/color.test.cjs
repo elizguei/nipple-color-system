@@ -1,0 +1,11 @@
+const {test}=require('node:test'),assert=require('node:assert/strict'),NC=require('../src/color.js');
+test('sRGB white and black D65 Lab',()=>{assert.ok(Math.abs(NC.lab('#FFFFFF')[0]-100)<.001);assert.deepEqual(NC.lab('#000000'),[0,0,0])});
+test('CIEDE2000 reference pairs Sharma et al.',()=>{for(const [a,b,d] of [[[50,2.6772,-79.7751],[50,0,-82.7485],2.0425],[[50,3.1571,-77.2803],[50,0,-82.7485],2.8615],[[50,2.8361,-74.02],[50,0,-82.7485],3.4412],[[50,-1.3802,-84.2814],[50,0,-82.7485],1],[[50,0,0],[50,-1,2],2.3669]]){assert.ok(Math.abs(NC.delta(a,b)-d)<.0001);assert.ok(Math.abs(NC.delta(b,a)-d)<.0001)}});
+test('matching exact colour first',()=>{assert.equal(NC.match([{id:'NC-0001',hex:'#FFFFFF'},{id:'NC-0002',hex:'#A57772'}],'#A57772')[0].id,'NC-0002')});
+test('extract single colour',()=>{assert.deepEqual(NC.extract([[10,20,30],[10,20,30]]),{hex:'#0A141E',palette:[{hex:'#0A141E',weight:1}]})});
+test('extract deterministic weighted palette',()=>{let p=[[255,0,0],[255,0,0],[0,0,255]],a=NC.extract(p);assert.deepEqual(a,NC.extract(p));assert.equal(a.palette.length,2);assert.equal(a.palette[0].weight,2/3)});
+const sample={id:'NC-0001',hex:'#AABBCC',palette:[{hex:'#AABBCC',weight:1}],designUse:false,method:'photo-uncalibrated'},d={schema:1,kind:'released',samples:[sample]};
+test('valid released record',()=>assert.deepEqual(NC.validate(d),d));
+test('reject private fields, duplicate ID and mixed origin',()=>{assert.throws(()=>NC.validate({...d,samples:[{...sample,filename:'private.jpg'}]}));assert.throws(()=>NC.validate({...d,samples:[sample,sample]}));assert.throws(()=>NC.validate({...d,kind:'synthetic'}))});
+test('reject bad weights, invalid hex and missing permission',()=>{assert.throws(()=>NC.validate({...d,samples:[{...sample,palette:[{hex:'#AABBCC',weight:.5}]}]}));assert.throws(()=>NC.validate({...d,samples:[{...sample,hex:'bad'}]}));assert.throws(()=>NC.validate({...d,samples:[{...sample,designUse:undefined}]}))});
+test('WCAG contrast reference',()=>assert.equal(NC.contrast('#FFFFFF','#000000'),21));

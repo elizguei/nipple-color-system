@@ -1,0 +1,15 @@
+# Local environment and generated distributions
+.DS_Store
+node_modules/
+.env*
+*.zip
+private-workspace/
+private/
+photos/
+exports/
+released-colours.json
+# Only the bundled synthetic data files belong in this repository.
+# Never replace them with an exhibition edition; run npm run check:public before committing.
+/assets/specimens/*
+!/assets/specimens/README.md
+# Approved non-participant illustrations and documentation images may be tracked.

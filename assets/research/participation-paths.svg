@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 530" role="img" aria-labelledby="title desc">
+<title id="title">Two paths of chromatic participation</title>
+<desc id="desc">The photographic archive branches into Atlas, with visible sources and personal extraction, and Studio, with specific sources withheld until simulated checkout. Both retain source, method and use records. Illustrative colours only.</desc>
+<rect width="900" height="530" fill="#fff"/>
+<rect x="300.0" y="18" width="300" height="58" fill="#F5F5F2" stroke="#D6D6D6"/>
+<text x="450.0" y="42" font-family="monospace" font-size="15" text-anchor="middle" fill="#171717">PHOTOGRAPHIC ARCHIVE</text>
+<text x="450.0" y="61" font-family="monospace" font-size="13" text-anchor="middle" fill="#656565">MULTIPLE SOURCES</text>
+<path d="M450.0 76V95H225V112 M450.0 95H675V112" fill="none" stroke="#9A9A98" stroke-width="1.3"/>
+<rect x="93.0" y="112" width="264" height="44" fill="#F5F5F2" stroke="#D6D6D6"/>
+<text x="225" y="140" font-family="monospace" font-size="15" text-anchor="middle" fill="#171717">01 / ATLAS</text>
+<text x="225" y="188.0" font-family="monospace" font-size="15" text-anchor="middle" fill="#171717">VISIBLE SOURCE</text>
+<text x="225" y="235.0" font-family="monospace" font-size="15" text-anchor="middle" fill="#171717">EXTRACT / SAMPLE</text>
+<text x="225" y="282.0" font-family="monospace" font-size="15" text-anchor="middle" fill="#171717">PERSONAL COLOUR ARCHIVE</text>
+<path d="M225 156V169 M225 207V216 M225 246V263 M225 301V315" fill="none" stroke="#9A9A98" stroke-width="1.3"/>
+<rect x="93.0" y="315" width="84" height="106" fill="#714F4B" stroke="none"/>
+<rect x="183.0" y="315" width="84" height="106" fill="#A56A5E" stroke="none"/>
+<rect x="273.0" y="315" width="84" height="106" fill="#D2A394" stroke="none"/>
+<path d="M225 421V443H450.0" fill="none" stroke="#9A9A98" stroke-width="1.3"/>
+<rect x="543.0" y="112" width="264" height="44" fill="#F5F5F2" stroke="#D6D6D6"/>
+<text x="675" y="140" font-family="monospace" font-size="15" text-anchor="middle" fill="#171717">02 / STUDIO</text>
+<text x="675" y="188.0" font-family="monospace" font-size="15" text-anchor="middle" fill="#171717">SPECIFIC SOURCE WITHHELD</text>
+<text x="675" y="235.0" font-family="monospace" font-size="15" text-anchor="middle" fill="#171717">SELECT / COMPOSE</text>
+<text x="675" y="282.0" font-family="monospace" font-size="15" text-anchor="middle" fill="#171717">SIMULATED CHECKOUT</text>
+<path d="M675 156V169 M675 207V216 M675 246V263 M675 301V315" fill="none" stroke="#9A9A98" stroke-width="1.3"/>
+<rect x="543.0" y="315" width="84" height="106" fill="#C28A7F" stroke="none"/>
+<rect x="633.0" y="315" width="84" height="106" fill="#A97764" stroke="none"/>
+<rect x="723.0" y="315" width="84" height="106" fill="#884A3D" stroke="none"/>
+<path d="M675 421V443H450.0" fill="none" stroke="#9A9A98" stroke-width="1.3"/>
+<path d="M450.0 443V458" fill="none" stroke="#9A9A98" stroke-width="1.3"/>
+<rect x="300.0" y="458" width="300" height="56" fill="#F5F5F2" stroke="#D6D6D6"/>
+<text x="450.0" y="480" font-family="monospace" font-size="15" text-anchor="middle" fill="#171717">CHROMATIC PROVENANCE</text>
+<text x="450.0" y="499" font-family="monospace" font-size="13" text-anchor="middle" fill="#656565">SOURCE / METHOD / USE</text>
+</svg>
