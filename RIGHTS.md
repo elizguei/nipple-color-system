@@ -21,7 +21,7 @@ To the extent the author owns the relevant copyright, the following original mat
 
 The CC license permits sharing and adaptation for noncommercial purposes, with attribution, a license link and an indication of changes. It is irrevocable for compliant recipients. Where material is already available under MIT, recipients may continue to rely on that grant, including commercial use. This is an additional licensing option, not a retroactive restriction. Copyright exceptions and limitations remain unaffected.
 
-Suggested attribution: Yu-Chien Kuei / KUEIARTS / Xenoesis Lab, *Nipple Color System: Participatory Chromatics & Bodily Provenance*, V1.0.0 (2026), [project website](https://elizguei.github.io/nipple-color-system/), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Indicate modifications, if any; do not imply endorsement.
+Suggested attribution: Yu-Chien Kuei / KUEIARTS / Xenoesis Lab, *Nipple Color System: Participatory Chromatics & Bodily Provenance*, V1.0.0 (2026), [project website](https://kueiarts.github.io/nipple-color-system/), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Indicate modifications, if any; do not imply endorsement.
 
 ## 3. Artwork, photographic documentation and participant-derived material
 

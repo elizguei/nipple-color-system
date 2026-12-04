@@ -5,7 +5,7 @@ Yu-Chien Kuei / KUEIARTS / Xenoesis Lab · V1.0.0
 
 ![Version: v1.0.0](https://img.shields.io/badge/version-v1.0.0-777777?style=flat) [![Code: MIT](https://img.shields.io/badge/code-MIT-777777?style=flat)](LICENSE) [![Research: CC BY-NC 4.0](https://img.shields.io/badge/research-CC%20BY--NC%204.0-777777?style=flat)](RIGHTS.md)
 
-[**Launch the artwork ↗**](https://elizguei.github.io/nipple-color-system/) · [Research framework](docs/RESEARCH.md) · [Run locally](#run-locally)
+[**Launch the artwork ↗**](https://kueiarts.github.io/nipple-color-system/) · [Research framework](docs/RESEARCH.md) · [Run locally](#run-locally)
 
 Nipple Color System is a participatory colour archive and critical design instrument developed from an earlier physical colour fan. It asks what happens to the meaning of an intimate bodily colour when it is chosen as a design material before its specific photographic origin is disclosed. The work connects photographic representation, the circulation of colour, and the provenance of bodily contributions.
 

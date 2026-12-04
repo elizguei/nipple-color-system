@@ -2,7 +2,7 @@
 // The public repository keeps synthetic fixtures. Only the canonical hosted site loads the reviewed edition.
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.NCExhibition=api;})(typeof window!=='undefined'?window:globalThis,function(){
  const origin='https://nipple-color-system.pages.dev';
- const liveOrigin='https://elizguei.github.io';
+ const liveOrigin='https://kueiarts.github.io';
  function isLive(loc){return loc.origin===liveOrigin && /^\/nipple-color-system(?:\/|$)/.test(loc.pathname);}
  function validateManifest(raw,NC){
   if(!raw||raw.schema!==1||typeof raw.artwork!=='boolean'||!Array.isArray(raw.photos)||!raw.receiptThumbs||typeof raw.receiptThumbs!=='object'||Array.isArray(raw.receiptThumbs))throw Error('Invalid exhibition manifest');
